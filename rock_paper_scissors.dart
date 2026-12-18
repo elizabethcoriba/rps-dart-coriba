@@ -1,3 +1,5 @@
+// IT 120 - Laboratory Activity
+// Class Code: ICLX3
 import 'dart:io';
 
 /// Gets a player's name and uses a default name when the input is empty.
