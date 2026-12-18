@@ -1,3 +1,5 @@
+// IT 120 - Laboratory Activity
+// Class Code: ICLX3
 # Rock, Paper, Scissors in Dart
 
 Name: Elizabeth C. Coriba
