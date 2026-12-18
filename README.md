@@ -1,8 +1,7 @@
 # Rock, Paper, Scissors in Dart
 
 Name: Elizabeth C. Coriba
-Course/Year/Section: BSIT-B2 ICLX3
-
+Course/Year/Section: ICLX3
 ## How to run
 
 1. Open this folder in VS Code or a terminal.
